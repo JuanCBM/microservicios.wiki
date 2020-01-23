@@ -1,5 +1,5 @@
 * Permite comunicar los microservicios.
-* Existen dos formas de comuniarlos
+* Existen dos formas de comunicarlos:
 1. Http RestTemplate
 2. Feign de Netflix
 

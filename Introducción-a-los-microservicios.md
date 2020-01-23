@@ -7,9 +7,9 @@ Los microservicios disponen de una serie de características:
 
 Estructura:
                          --> MicroServicio 1
-                                 |
+                                 
 [SERVIDOR DE NOMBRES]    --> MicroServicio 2
-                                 |
+                                 
                          --> MicroServicio 3
 
 El servidor de nombres otorga un id a los microservicios y al conectarse obtienen información del resto de microservicios

@@ -5,12 +5,12 @@ Los microservicios disponen de una serie de características:
 * Es posible comunicar entre ellos mediante Protocolo Http (Api Rest)
 * Desacoplan puerto e ip, denominado autodescubrimiento.
 
-Estructura:
-                         --> MicroServicio 1
+Estructura:        
                                  
-[SERVIDOR DE NOMBRES]    --> MicroServicio 2
-                                 
-                         --> MicroServicio 3
+[SERVIDOR DE NOMBRES]:
+--> MicroServicio 1
+--> MicroServicio 2
+--> MicroServicio 3
 
 El servidor de nombres otorga un id a los microservicios y al conectarse obtienen información del resto de microservicios
 

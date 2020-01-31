@@ -10,6 +10,7 @@ Se suele asignar un tiempo de expiración o caducidad. Dependiendo del contexto 
 
 Es Stateless, siempre que queramos acceder a una información del backend, deberemos mandar el token.
 
+---------------------------------------------------------------------------------------------------------------------
 
 - Usuario hace login con usuario y password.
 - Servidor valida a través del Oaut2 y crea un JWT con un Secret.
@@ -22,3 +23,5 @@ Es Stateless, siempre que queramos acceder a una información del backend, deber
 - Servidor obtiene datos del usuario (Claims)
 - Servidor verifica (Claims) permisos y roles.
 - Servidor retorna información
+
+---------------------------------------------------------------------------------------------------------------------

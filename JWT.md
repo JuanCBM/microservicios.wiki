@@ -1,4 +1,3 @@
-## JWT
 Utiliza el standard RFC 7519
 * Usuario manda un codigo alfanumerico
 * El servidor lo valida y comprueba si está en el sistema y permite ver si tiene el perfil para acceder a las rutas.
@@ -25,3 +24,11 @@ Es Stateless, siempre que queramos acceder a una información del backend, deber
 - Servidor retorna información
 
 ---------------------------------------------------------------------------------------------------------------------
+
+Dispone de tres partes, 
+- Header: Algoritmo de condificación y tipo.
+- Payload: Datos o información del usuario.
+- Verify signature: Firma, dispone de un código secreto y lo hace seguro, permite saber si el JWT ha sido modificado.
+
+
+

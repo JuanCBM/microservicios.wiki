@@ -15,6 +15,7 @@ Es Stateless, siempre que queramos acceder a una información del backend, deber
 - Servidor valida a través del Oaut2 y crea un JWT con un Secret.
 - Cliente almacena en Sesión (Sesión: alcance del navegador si cerramos se pierde. Guardamos en localstorage se guarda en el ordenador y aunque cerremos se mantiene) el token y lo utiliza, para pedir información
 
+---------------------------------------------------------------------------------------------------------------------
 
 - Cliente envía en las cabeceras de petición HTTP JWT
 - Servidor valida el token. 

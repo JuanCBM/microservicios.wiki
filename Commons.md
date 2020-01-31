@@ -1,0 +1,3 @@
+* Es necesario crear una librería con los datos comunes a los microservicios para evitar repetir código.
+* Eliminando el main del proyecto y el pluggin de Spring podemos hacer un install y generar en la carpeta target un jar con la librería.
+* Es necesario eliminar la configuración automática de la BBDD de nuestro proyecto en la clase principal de la Aplicación. Al tener commons las anotaciones de JPA, donde utilicemos esta librería debemos configurar la BBDD o excluir la configuración automática de la BBDD en ese microservicio.

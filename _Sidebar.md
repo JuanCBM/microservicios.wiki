@@ -1,7 +1,14 @@
-  * [Home](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
-  * [Installation](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
-  * [Usage](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
-    * [Tutorial mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
-    * [Init mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
-    * [Command line modifiers](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
-  * [Roadmap](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
+  * [Home](https://github.com/JuanCBM/microservicios/wiki)
+  * [1. Introducción a los microservicios](https://github.com/JuanCBM/microservicios/wiki/1.-Introducci%C3%B3n-a-los-microservicios)
+  * [2. Feign](https://github.com/JuanCBM/microservicios/wiki/2.-Feign)
+  * [3. Ribbon](https://github.com/JuanCBM/microservicios/wiki/3.-Ribbon)
+  * [4. Eureka](https://github.com/JuanCBM/microservicios/wiki/4.-Eureka)
+  * [5. Hystrix](https://github.com/JuanCBM/microservicios/wiki/5.-Hystrix)
+  * [6. Zuul](https://github.com/JuanCBM/microservicios/wiki/6.-Zuul)
+  * [7. Servidor de configuración
+](https://github.com/JuanCBM/microservicios/wiki/7.-Servidor-de-configuraci%C3%B3n)
+  * [8. Commons
+](https://github.com/JuanCBM/microservicios/wiki/8.-Commons)
+  * [9. JWT](https://github.com/JuanCBM/microservicios/wiki/9.-JWT)
+  * [10. Spring Security](https://github.com/JuanCBM/microservicios/wiki/10.-Spring-Security)
+

@@ -12,4 +12,5 @@
 * [9. JWT](https://github.com/JuanCBM/microservicios/wiki/9.-JWT)
 * [10. Spring Security](https://github.com/JuanCBM/microservicios/wiki/10.-Spring-Security)
   * [10.1 Usuarios](https://github.com/JuanCBM/microservicios/wiki/10.1-Microservicio-Usuarios)
+  * [10.2 Oauth](https://github.com/JuanCBM/microservicios/wiki/10.2-Microservicio-Oauth)
 

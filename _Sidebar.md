@@ -13,4 +13,6 @@
 * [10. Spring Security](https://github.com/JuanCBM/microservicios/wiki/10.-Spring-Security)
   * [10.1 Usuarios](https://github.com/JuanCBM/microservicios/wiki/10.1-Microservicio-Usuarios)
   * [10.2 Oauth](https://github.com/JuanCBM/microservicios/wiki/10.2-Microservicio-Oauth)
+  * [10.3 Zuul Resource Server](https://github.com/JuanCBM/microservicios/wiki/10.3-Zuul-como-servidor-de-recurso)
+
 

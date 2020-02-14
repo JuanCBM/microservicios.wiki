@@ -17,4 +17,4 @@
   * [10.4 Oauth en servidor de configuración](https://github.com/JuanCBM/microservicios/wiki/10.4-Oauth-en-servidor-de-configuraci%C3%B3n)
   * [10.5 Eventos de autenticación](https://github.com/JuanCBM/microservicios/wiki/10.5-Eventos-de-autenticaci%C3%B3n)
  * [11. Base de datos MySQL](https://github.com/JuanCBM/microservicios/wiki/11.-Base-de-datos-MySQL)
- * [12. Base de datos Postgresl](https://github.com/JuanCBM/microservicios/wiki/12.-Base-de-datos-Postgresql)
+ * [12. Base de datos PostgreSQL](https://github.com/JuanCBM/microservicios/wiki/12.-Base-de-datos-PostgreSQL)

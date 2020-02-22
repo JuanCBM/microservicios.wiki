@@ -18,4 +18,7 @@
   * [10.5 Eventos de autenticación](https://github.com/JuanCBM/microservicios/wiki/10.5-Eventos-de-autenticaci%C3%B3n)
  * [11. Base de datos MySQL](https://github.com/JuanCBM/microservicios/wiki/11.-Base-de-datos-MySQL)
  * [12. Base de datos PostgreSQL](https://github.com/JuanCBM/microservicios/wiki/12.-Base-de-datos-PostgreSQL)
- * [13. Spring Cloud Sleuth y Zipkin](https://github.com/JuanCBM/microservicios/wiki/13.-Spring-Cloud-Sleuth-y-Zipkin)
+ * [13. Trazabilidad distribuida](https://github.com/JuanCBM/microservicios/wiki/13.-Trazabilidad-distribuida)
+   * [13.1 Spring Cloud Sleuth](https://github.com/JuanCBM/microservicios/wiki/13.1-Spring-Cloud-Sleuth)
+   * [13.2 Zipkin](https://github.com/JuanCBM/microservicios/wiki/13.2-Zipkin)
+   * [13.3 Broker de mensajería (RabbitMQ)](https://github.com/JuanCBM/microservicios/wiki/13.3-Broker-de-mensajer%C3%ADa-(RabbitMQ))

@@ -24,8 +24,8 @@
    * [13.3 Broker de mensajería (RabbitMQ)](https://github.com/JuanCBM/microservicios/wiki/13.3-Broker-de-mensajer%C3%ADa-(RabbitMQ))
  * [14. Docker](https://github.com/JuanCBM/microservicios/wiki/14.-Docker)
    * [14.1 Aplicado al proyecto](https://github.com/JuanCBM/microservicios/wiki/14.1-Aplicado-al-proyecto)
-   * [14.2 Aplicado al proyecto (2)](https://github.com/JuanCBM/microservicios/wiki/14.1-Aplicado-al-proyecto-(2))
-   * [14.3 Aplicado al proyecto (3)](https://github.com/JuanCBM/microservicios/wiki/14.1-Aplicado-al-proyecto-(3))
+   * [14.2 Aplicado al proyecto p.2](https://github.com/JuanCBM/microservicios/wiki/14.1-Aplicado-al-proyecto-p.2)
+   * [14.3 Aplicado al proyecto p.3](https://github.com/JuanCBM/microservicios/wiki/14.1-Aplicado-al-proyecto-p.3)
 
 
 
